@@ -1,0 +1,115 @@
+body {
+	background-image: url("../asset/image/fixban-bg.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+
+}
+
+body::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.816);
+	z-index: -1;
+}
+#logo-brand {
+	width: 15rem;
+	object-fit: cover;
+}
+
+header {
+	position: fixed;
+	width: 100%;
+	z-index: 100;
+}
+
+#navbarDropdownMenuLink {
+	color: rgb(255, 255, 255) !important;
+	text-decoration: none !important;
+}
+#dropdown-user li a:hover {
+	background-color: #6880b8;
+	color: white !important;
+}
+
+#back2 {
+	background-color: #6880b8;
+	padding: 0.4rem;
+	width: 2.4rem;
+	height: 2.4rem;
+	border-radius: 100%;
+	position: relative;
+	left: 35%;
+}
+
+#back2 i {
+	font-size: 30px;
+	position: relative;
+	right: 3px;
+	color: white;
+}
+
+.profile-card {
+	background-color: rgba(0, 0, 0, 0.59);
+	color: white;
+	padding: 20px;
+	border-radius: 10px;
+	text-align: center;
+	width: 23rem;
+	height: 18rem;
+	position: relative;
+	top: 4rem;
+	box-shadow: 5px 5px 12px 0px #ffffff83;
+}
+
+.section-1 {
+	padding: 5rem;
+}
+.section-1 {
+	position: relative;
+	z-index: 0;
+	overflow: hidden;
+}
+.sec-1-content h1 {
+	z-index: 7;
+}
+
+.bxs-user-account {
+	background-color: #ecbe29;
+	border-radius: 100%;
+	padding: 1rem;
+}
+.edit-profil {
+	background-color: #6880b8;
+	border: none;
+	color: white;
+	border-radius: 6px;
+	padding: 0.5rem;
+	position: relative;
+}
+.edit-profil:hover {
+	background-color: rgb(112, 136, 193);
+	border: none;
+	color: white;
+	border-radius: 6px;
+	padding: 0.5rem;
+}
+
+.modal-dialog {
+	background-color: #6880b8;
+}
+
+@media screen and (max-width: 700px) {
+	#logo-brand{
+		width: 10rem;
+	}
+
+	#back2 {
+
+	left: 10%;
+}
+}

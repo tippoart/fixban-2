@@ -1,0 +1,130 @@
+@media screen and (max-width: 700px) {
+	body{
+		overflow-x: hidden;
+	}
+	#logo-brand {
+		width: 10rem;
+	}
+
+	.section-1 {
+		height: 115vh;
+	}
+
+	.section-1 h1 {
+		font-size: 30px;
+	}
+	.section-1 h2 {
+		font-size: 25px;
+	}
+
+	.sec-1-content {
+		bottom: 5rem;
+	}
+
+	#urgent-call {
+		left: 0%;
+	}
+
+	#pesanlayanan {
+		left: 8%;
+		width: 3rem;
+	}
+
+	.pesan-layanan-span {
+		display: none;
+	}
+
+	#chatting {
+		left: 87%;
+		top: 80%;
+	}
+
+	.chat-popup {
+		width: 350px;
+	}
+
+	.section-2 {
+		height: auto;
+	}
+
+	#card-sec2 {
+		flex-direction: column;
+		gap: 5rem;
+	}
+	.section-4 {
+		height: auto;
+        padding: 2rem;
+	}
+	.sec-4-card-mobile {
+		flex-direction: column;
+	}
+
+	.card-sec4 {
+		width: 100%;
+	}
+	.card-sec4-1 {
+		width: 100%;
+	}
+	.card-sec4-2 {
+		width: 100%;
+	}
+	.card-sec4-10 {
+		width: 100%;
+	}
+
+	#pesanan {
+		left: 0%;
+        width: 7rem;
+	}
+
+	.sec-5{
+		padding: 1.5rem;
+	}
+
+	.sec-5 p {
+		text-align: center;
+	}
+
+	.card-lokasi {
+		flex-direction: column;
+	}
+
+	.maps-loction {
+		width: 100%;
+	}
+
+	.gambar-lokasi {
+		width: 100%;
+	}
+	.sec-5-testimonial {
+		width: 100%;
+	}
+	#bar-item {
+		margin-top: 7rem;
+		width: 90%;
+	}
+	#bar-item .bar {
+		width: 18rem;
+	}
+
+	#bar-content {
+		width: 17rem;
+	}
+
+	.dompet2 {
+		right: 50%;
+	}
+
+	#section-3 {
+		padding: 1rem;
+	}
+	#card-sec3 {
+		width: 20rem;
+		position: relative;
+		right: 15%;
+		gap: 1rem;
+	}
+	.pengalaman {
+		width: 20rem;
+	}
+}
